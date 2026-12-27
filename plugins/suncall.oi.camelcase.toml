@@ -4,3 +4,8 @@ repository = "https://github.com/Jonni-java/OiCamelCase"
 version = "0.1.0"
 package = "https://github.com/Jonni-java/OiCamelCase/releases/download/v0.1.0/suncall.oi.camelcase-0.1.0.oiplugin"
 sha256 = "8ee5f0391304f8742c6de408b537337f042e7f782d8d7b811757e13fae6d302e"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/Jonni-java/OiCamelCase/releases/download/v0.2.0/suncall.oi.camelcase-0.2.0.oiplugin"
+sha256 = "e8cc72d7a2ad1e138f1f818a26479341c1806c2ded2c7ebfc54bc2695bdcaf95"
